@@ -67,7 +67,7 @@ const destinations = [
     jakartaSkylineImg,
   ],
   description:
-    "Jakarta merupakan ibu kota Indonesia yang memadukan sejarah, budaya, dan kehidupan modern. Kota ini menawarkan destinasi ikonik seperti Monumen Nasional (Monas), Kota Tua, Museum Nasional, serta beragam kuliner dan pusat hiburan yang menjadi daya tarik wisata.",
+    "Jakarta merupakan ibu kota Indonesia yang memadukan sejarah, budaya, dan kehidupan modern. Kota ini menawarkan destinasi ikonik seperti Monumen Nasional (Monas), Kota Tua, Museum Nasional, serta beragam kuliner dan pusat hiburan yang menjadi daya tarik wisata yang luar biasa.",
   facilities: ["Parkir Area", "Toilet", "Warung", "Mushola", "Spot Foto"],
   lat: -6.175392,
   lng: 106.827153,
