@@ -14,11 +14,11 @@ const app = express();
 // port otomatis kalau port sebelumnya masih dipakai proses lain), plus
 // CLIENT_URL kalau diisi manual di .env untuk kebutuhan production.
 const localhostPattern = /^http:\/\/(localhost|127\.0\.0\.1):\d+$/;
-
+const vercelPattern = /^https:\/\/[a-zA-Z0-9-]+\.vercel\.app$/;
 app.use(
   cors({
     origin: (origin, callback) => {
-      if (!origin || localhostPattern.test(origin) || origin === process.env.CLIENT_URL) {
+      if (!origin || localhostPattern.test(origin) || vercelPattern.test(origin) || origin === process.env.CLIENT_URL) {
         return callback(null, true);
       }
       callback(new Error("Origin tidak diizinkan oleh CORS."));
