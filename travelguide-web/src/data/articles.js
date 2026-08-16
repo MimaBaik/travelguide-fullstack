@@ -37,13 +37,13 @@ const relatedArticles = [
     date: "10 Agustus 2026",
     image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80",
   },
-  {
-    id: 6,
-    title: "Itinerary 3 Hari di Nusa Penida",
-    category: "Wisata",
-    date: "5 Agustus 2026",
-    image: "https://images.unsplash.com/photo-1518509562904-e7ef99cddff9?w=800&q=80",
-  },
+ {
+  id: 6,
+  title: "Itinerary 3 Hari di Nusa Penida",
+  category: "Wisata",
+  date: "5 Agustus 2026",
+  image: "https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?w=800&q=80",
+},
   {
     id: 7,
     title: "Kuliner Enak di Nusa Penida",
