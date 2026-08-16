@@ -1,3 +1,7 @@
+import jakartaMonasImg from "../assets/foods/jakarta-monas.jpg";
+import jakartaHiImg from "../assets/foods/jakarta-hi.jpg";
+import jakartaKotaTuaImg from "../assets/foods/jakarta-kotatua.jpg";
+import jakartaSkylineImg from "../assets/foods/jakarta-skyline.jpg";
 const destinations = [
   {
     id: 1,
@@ -45,7 +49,7 @@ const destinations = [
     lat: -8.4095,
     lng: 115.1889,
   },
-  {
+ {
   id: 3,
   name: "Jakarta",
   location: "Jakarta",
@@ -55,19 +59,19 @@ const destinations = [
   category: "Budaya",
   hours: "08.00 - 17.00",
   bestFor: "Wisata Budaya",
-  image: "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=1200&q=80",
+  image: jakartaMonasImg,
   gallery: [
-    "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&q=80",
-    "https://images.unsplash.com/photo-1555899434-94d1368aa7af?w=600&q=80",
-    "https://images.unsplash.com/photo-1578469645742-46cae010e5d4?w=600&q=80",
-    "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600&q=80",
+    jakartaMonasImg,
+    jakartaHiImg,
+    jakartaKotaTuaImg,
+    jakartaSkylineImg,
   ],
   description:
     "Jakarta merupakan ibu kota Indonesia yang memadukan sejarah, budaya, dan kehidupan modern. Kota ini menawarkan destinasi ikonik seperti Monumen Nasional (Monas), Kota Tua, Museum Nasional, serta beragam kuliner dan pusat hiburan yang menjadi daya tarik wisata.",
   facilities: ["Parkir Area", "Toilet", "Warung", "Mushola", "Spot Foto"],
   lat: -6.175392,
   lng: 106.827153,
- },
+},
   {
     id: 4,
     name: "Labuan Bajo",
