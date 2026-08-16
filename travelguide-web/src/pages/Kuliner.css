@@ -1,0 +1,57 @@
+.kuliner-hero {
+  background: linear-gradient(135deg, var(--color-primary-light) 0%, #FFFFFF 60%);
+  padding: var(--space-8) 0;
+}
+
+.kuliner-hero-inner {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+.kuliner-hero-inner h1 {
+  font-size: 38px;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  letter-spacing: -0.02em;
+}
+
+.kuliner-hero-inner p {
+  font-size: 15.5px;
+  color: var(--color-text-muted);
+  max-width: 560px;
+  line-height: 1.6;
+}
+
+.kuliner-filter-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.kuliner-count {
+  font-size: 13.5px;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.kuliner-grid {
+  align-items: stretch;
+}
+
+.kuliner-empty {
+  text-align: center;
+  padding: var(--space-8) 0;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 640px) {
+  .kuliner-hero-inner h1 {
+    font-size: 26px;
+  }
+}

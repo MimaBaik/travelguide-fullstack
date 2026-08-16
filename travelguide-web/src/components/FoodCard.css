@@ -1,0 +1,59 @@
+.food-card-image {
+  position: relative;
+  height: 150px;
+  overflow: hidden;
+}
+
+.food-card-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--color-white);
+  box-shadow: var(--shadow-sm);
+}
+
+.food-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.food-card:hover .food-card-image img {
+  transform: scale(1.08);
+}
+
+.food-card-body {
+  padding: var(--space-4);
+}
+
+.food-card-name {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.food-card-location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.food-card-desc {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+  margin-top: var(--space-2);
+}
+
+.food-card-price {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  margin-top: var(--space-3);
+}

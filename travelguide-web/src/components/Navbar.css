@@ -1,0 +1,133 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  height: 76px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: 800;
+  font-size: 19px;
+  color: var(--color-primary-dark);
+  flex-shrink: 0;
+}
+
+.navbar-logo-icon {
+  color: var(--color-primary);
+  font-size: 20px;
+  display: flex;
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  flex-shrink: 0;
+}
+
+.navbar-menu-link {
+  font-weight: 600;
+  font-size: 14.5px;
+  color: var(--color-text);
+  padding: 8px 0;
+  transition: color 0.15s ease;
+}
+
+.navbar-menu-link:hover {
+  color: var(--color-primary);
+}
+
+.navbar-menu-actions {
+  display: none;
+}
+
+.navbar-search {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-shrink: 0;
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--color-primary-dark);
+  white-space: nowrap;
+}
+
+.navbar-user svg {
+  font-size: 18px;
+  color: var(--color-primary);
+}
+
+
+.navbar-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: var(--color-text);
+}
+
+@media (max-width: 900px) {
+  .navbar-menu {
+    position: fixed;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: var(--color-white);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: var(--space-5) var(--space-6);
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-130%);
+    opacity: 0;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+    gap: var(--space-4);
+  }
+
+  .navbar-menu.is-open {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  .navbar-menu-actions {
+    display: flex;
+    gap: var(--space-3);
+    margin-top: var(--space-2);
+  }
+
+  .navbar-actions {
+    display: none;
+  }
+
+  .navbar-toggle {
+    display: block;
+  }
+
+  .navbar-inner {
+    gap: var(--space-4);
+  }
+}

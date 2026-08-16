@@ -1,0 +1,58 @@
+const videos = [
+  {
+    id: 1,
+    title: "Panduan Wisata Bali",
+    location: "Bali",
+    category: "Wisata Alam",
+    duration: "10:24",
+    youtubeId: "GMy5mpohBy0",
+    thumbnail: "https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?w=800&q=80",
+  },
+  {
+    id: 2,
+    title: "Raja Ampat: Surga Tersembunyi",
+    location: "Papua Barat",
+    category: "Diving",
+    duration: "12:03",
+    youtubeId: "0L-Y4qJHIGM",
+    thumbnail: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80",
+  },
+  {
+    id: 3,
+    title: "Menjelajahi Wonderful Indonesia",
+    location: "Danau Toba, Yogyakarta, Flores, Bali",
+    category: "Budaya",
+    duration: "8:15",
+    youtubeId: "lCzKBJyxc6I",
+    thumbnail: "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=800&q=80",
+  },
+  {
+    id: 4,
+    title: "Kesan Pertama di Labuan Bajo",
+    location: "Nusa Tenggara Timur",
+    category: "Wisata Alam",
+    duration: "9:47",
+    youtubeId: "YRdyyXbVNR0",
+    thumbnail: "https://images.unsplash.com/photo-1573790387438-4da905039392?w=800&q=80",
+  },
+  {
+    id: 5,
+    title: "We Love Bali",
+    location: "Bali",
+    category: "Wisata Alam",
+    duration: "5:30",
+    youtubeId: "jsL4TsdVtUU",
+    thumbnail: "https://loremflickr.com/800/533/bali,temple,sunset",
+  },
+  {
+    id: 6,
+    title: "Keajaiban Bali dalam 4K",
+    location: "Bali",
+    category: "Wisata Alam",
+    duration: "6:41",
+    youtubeId: "vy2TecqDi8Q",
+    thumbnail: "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800&q=80",
+  },
+];
+
+export default videos;
